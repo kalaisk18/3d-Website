@@ -1,0 +1,43 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1630"/>
+      <stop offset="100%" stop-color="#09101f"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6EA8FF"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <g stroke="#6EA8FF" stroke-opacity="0.12" stroke-width="1">
+    <path d="M0 100h1200M0 200h1200M0 300h1200M0 400h1200M0 500h1200M0 600h1200"/>
+    <path d="M100 0v700M200 0v700M300 0v700M400 0v700M500 0v700M600 0v700M700 0v700M800 0v700M900 0v700M1000 0v700M1100 0v700"/>
+  </g>
+  <circle cx="860" cy="280" r="180" fill="#6EA8FF" fill-opacity="0.08"/>
+  <circle cx="860" cy="280" r="120" fill="#6EA8FF" fill-opacity="0.06"/>
+  <g filter="url(#glow)">
+    <path d="M740 280a120 120 0 1 0 240 0a120 120 0 1 0-240 0" fill="none" stroke="#6EA8FF" stroke-width="2"/>
+    <path d="M800 280a60 60 0 1 0 120 0a60 60 0 1 0-120 0" fill="none" stroke="#7DD3FC" stroke-width="2"/>
+    <circle cx="860" cy="280" r="10" fill="#7DD3FC"/>
+    <path d="M860 160v40M860 360v40M740 280h40M940 280h40" stroke="#6EA8FF" stroke-width="2"/>
+  </g>
+  <g font-family="monospace" fill="#9ec5ff">
+    <text x="80" y="110" font-size="22" fill="#6EA8FF">NEXUS_AI //</text>
+    <text x="80" y="170" font-size="52" fill="#EDF2FF" font-family="Arial, sans-serif" font-weight="700">NEXUS AI</text>
+    <text x="80" y="215" font-size="22" fill="#9AAAC2" font-family="Arial, sans-serif">AI-powered conversational assistant</text>
+    <rect x="80" y="270" width="420" height="220" rx="14" fill="#0f1a2e" stroke="#6EA8FF" stroke-opacity="0.35"/>
+    <text x="110" y="320" font-size="16" fill="#7DD3FC">&gt; Hello, I'm NEXUS.</text>
+    <text x="110" y="355" font-size="16" fill="#9AAAC2">&gt; How can I help you today?</text>
+    <text x="110" y="405" font-size="16" fill="#EDF2FF">User: Explain this concept.</text>
+    <text x="110" y="445" font-size="16" fill="#7DD3FC">NEXUS: Here's a clear breakdown...</text>
+    <rect x="110" y="458" width="10" height="18" fill="#6EA8FF"/>
+  </g>
+  <g font-family="monospace" font-size="14" fill="#6EA8FF" opacity="0.8">
+    <text x="80" y="610">PYTHON</text>
+    <text x="170" y="610">NLP</text>
+    <text x="230" y="610">AI/ML</text>
+    <text x="310" y="610">API</text>
+  </g>
+</svg>
